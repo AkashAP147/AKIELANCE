@@ -101,10 +101,10 @@ export default function HomePage() {
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
-                  href="/founder"
+                  href="/about"
                   className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-transparent px-6 py-3 text-sm font-medium text-ink-light transition-colors hover:border-white/40 hover:bg-white/[0.04]"
                 >
-                  Meet the Founder
+                  About AKIELANCE
                 </Link>
               </div>
             </div>
@@ -295,7 +295,7 @@ export default function HomePage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7 space-y-6">
                 <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky-accent">
-                  04 / Founder
+                  04 / Leadership
                 </p>
                 <h2 className="font-display text-3xl font-semibold tracking-[-0.025em] sm:text-4xl">
                   {siteConfig.founder.name}
@@ -308,10 +308,10 @@ export default function HomePage() {
                 </p>
                 <div className="pt-2">
                   <Link
-                    href="/founder"
+                    href="/about#leadership"
                     className="inline-flex items-center gap-2 rounded-full border border-white/18 px-5 py-2.5 text-sm font-medium text-ink-light transition-colors hover:border-sky-accent/60 hover:bg-sky-accent/10"
                   >
-                    Explore Founder Portfolio
+                    About AKIELANCE & Leadership
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </div>
@@ -454,7 +454,7 @@ export default function HomePage() {
               </div>
               <div className="flex flex-wrap gap-4">
                 <Link
-                  href="/contact"
+                  href="/about#contact"
                   className="inline-flex items-center gap-2 rounded-full bg-ink-light px-6 py-3 text-sm font-medium text-obsidian transition-colors hover:bg-sky-accent"
                 >
                   Get in Touch

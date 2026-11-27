@@ -60,10 +60,10 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-4">
           <Link
-            href="/contact"
+            href="/about#contact"
             className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-4 py-1.5 text-xs font-medium tracking-wide text-ink-light transition-colors hover:border-sky-accent/50 hover:bg-sky-accent/10"
           >
-            Start a Conversation
+            Contact
             <ArrowUpRight className="h-3.5 w-3.5 text-sky-accent" />
           </Link>
         </div>

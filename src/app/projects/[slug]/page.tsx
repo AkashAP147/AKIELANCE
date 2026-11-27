@@ -178,7 +178,7 @@ export default async function ProjectDetailPage({
                 Discuss this system or collaborate on a similar engineering challenge.
               </p>
               <Link
-                href="/contact"
+                href="/about#contact"
                 className="inline-flex items-center gap-1.5 text-sm font-medium text-sky-accent hover:underline"
               >
                 Start a conversation

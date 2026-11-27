@@ -72,10 +72,8 @@ export const siteConfig = {
   },
   navigation: [
     { label: "Home", href: "/" },
-    { label: "About", href: "/about" },
     { label: "Projects", href: "/projects" },
-    { label: "Founder", href: "/founder" },
     { label: "Journal", href: "/journal" },
-    { label: "Contact", href: "/contact" },
+    { label: "About", href: "/about" },
   ],
 } as const;
