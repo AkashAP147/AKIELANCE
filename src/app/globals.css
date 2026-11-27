@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #070a10;
+  --bg-midnight: #0c111c;
+  --bg-navy-slate: #131a29;
+  --bg-alabaster: #f6f5f0;
+  --bg-stone: #eceae2;
+
+  --ink-light: #f4f4f1;
+  --ink-silver: #94a0b4;
+  --ink-muted-dark: #647087;
+  --ink-dark: #0b0f19;
+  --ink-slate: #475266;
+
+  --accent-sky: #5eb8e8;
+  --accent-sky-soft: rgba(94, 184, 232, 0.12);
+  --accent-sky-border: rgba(94, 184, 232, 0.35);
+
+  --border-dark: rgba(244, 244, 241, 0.1);
+  --border-light: rgba(11, 15, 25, 0.11);
+}
+
+@theme inline {
+  --color-obsidian: var(--bg-obsidian);
+  --color-midnight: var(--bg-midnight);
+  --color-navy-slate: var(--bg-navy-slate);
+  --color-alabaster: var(--bg-alabaster);
+  --color-stone: var(--bg-stone);
+  --color-ink-light: var(--ink-light);
+  --color-ink-silver: var(--ink-silver);
+  --color-ink-dark: var(--ink-dark);
+  --color-ink-slate: var(--ink-slate);
+  --color-sky-accent: var(--accent-sky);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--ink-light);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(94, 184, 232, 0.28);
+  color: #f4f4f1;
+}
+
+/* Architectural hairline grid utility */
+.bg-horizon-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 244, 241, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 244, 241, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-horizon-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(11, 15, 25, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 15, 25, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Focus ring consistency for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-sky);
+  outline-offset: 3px;
+}
