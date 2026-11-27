@@ -64,9 +64,9 @@ export const siteConfig = {
   },
   links: {
     // Update these environment variables or values when personal links are ready
-    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@akielance.com",
+    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contactakielance@gmail.com",
     github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/AkashAP147",
-    linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com",
+    linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com/in/akashpatil147/",
     resumePath: "/resume/Akash-Patil-Resume.pdf",
     siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://akielance.com",
   },
