@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { AkielanceWordmark } from "@/components/brand/AkielanceMark";
+import { ScrollHorizonBar } from "@/components/ui/ScrollHorizonBar";
 import { siteConfig } from "@/config/site";
 
 export function Navbar() {
@@ -80,6 +81,8 @@ export function Navbar() {
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
+
+      <ScrollHorizonBar />
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (

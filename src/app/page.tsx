@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 import { journalEntries } from "@/data/journal";
 import { HorizonHeroVisual } from "@/components/visuals/HorizonHeroVisual";
 import { ProjectVisual } from "@/components/visuals/ProjectVisual";
-import { Reveal } from "@/components/ui/MotionPrimitives";
+import { Reveal, StaggerGrid, StaggerItem, HorizonRule } from "@/components/ui/MotionPrimitives";
 
 const pillars = [
   {
@@ -190,13 +190,13 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 gap-px bg-black/10 border border-black/10 sm:grid-cols-2 lg:grid-cols-4">
+            <StaggerGrid className="grid grid-cols-1 gap-px bg-black/10 border border-black/10 sm:grid-cols-2 lg:grid-cols-4">
               {pillars.map((pillar) => {
                 const Icon = pillar.icon;
                 return (
-                  <div
+                  <StaggerItem
                     key={pillar.index}
-                    className="flex flex-col justify-between bg-alabaster p-7 space-y-6"
+                    className="flex flex-col justify-between bg-alabaster p-7 space-y-6 transition-colors hover:bg-white"
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-xs text-ink-slate">{pillar.index}</span>
@@ -210,10 +210,10 @@ export default function HomePage() {
                         {pillar.description}
                       </p>
                     </div>
-                  </div>
+                  </StaggerItem>
                 );
               })}
-            </div>
+            </StaggerGrid>
           </Reveal>
         </div>
       </section>
@@ -240,50 +240,51 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <StaggerGrid className="grid grid-cols-1 gap-8 md:grid-cols-2">
               {featuredProjects.map((project) => (
-                <Link
-                  key={project.slug}
-                  href={`/projects/${project.slug}`}
-                  className="group flex flex-col justify-between border border-white/10 bg-midnight transition-colors hover:border-sky-accent/45"
-                >
-                  <div>
-                    <ProjectVisual type={project.visualType} className="aspect-[16/9] border-0 border-b border-white/10" />
-                    <div className="p-7 space-y-4">
-                      <div className="flex items-center justify-between gap-4">
-                        <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-sky-accent">
-                          {project.category}
-                        </span>
-                        <span className="rounded-full border border-white/12 px-2.5 py-0.5 font-mono text-[11px] text-ink-silver">
-                          {project.status}
-                        </span>
-                      </div>
+                <StaggerItem key={project.slug}>
+                  <Link
+                    href={`/projects/${project.slug}`}
+                    className="group flex h-full flex-col justify-between border border-white/10 bg-midnight transition-all duration-300 hover:-translate-y-1 hover:border-sky-accent/45"
+                  >
+                    <div>
+                      <ProjectVisual type={project.visualType} className="aspect-[16/9] border-0 border-b border-white/10" />
+                      <div className="p-7 space-y-4">
+                        <div className="flex items-center justify-between gap-4">
+                          <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-sky-accent">
+                            {project.category}
+                          </span>
+                          <span className="rounded-full border border-white/12 px-2.5 py-0.5 font-mono text-[11px] text-ink-silver">
+                            {project.status}
+                          </span>
+                        </div>
 
-                      <div className="space-y-2">
-                        <h3 className="font-display text-xl font-semibold tracking-tight text-ink-light group-hover:text-sky-accent transition-colors flex items-center justify-between gap-2">
-                          <span>{project.title}</span>
-                          <ArrowUpRight className="h-4 w-4 shrink-0 opacity-50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
-                        </h3>
-                        <p className="text-sm leading-relaxed text-ink-silver">
-                          {project.shortDescription}
-                        </p>
+                        <div className="space-y-2">
+                          <h3 className="font-display text-xl font-semibold tracking-tight text-ink-light group-hover:text-sky-accent transition-colors flex items-center justify-between gap-2">
+                            <span>{project.title}</span>
+                            <ArrowUpRight className="h-4 w-4 shrink-0 opacity-50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
+                          </h3>
+                          <p className="text-sm leading-relaxed text-ink-silver">
+                            {project.shortDescription}
+                          </p>
+                        </div>
                       </div>
                     </div>
-                  </div>
 
-                  <div className="flex flex-wrap gap-2 border-t border-white/[0.06] px-7 py-4">
-                    {project.technologies.slice(0, 4).map((tech) => (
-                      <span
-                        key={tech}
-                        className="font-mono text-[11px] text-ink-silver/80"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                </Link>
+                    <div className="flex flex-wrap gap-2 border-t border-white/[0.06] px-7 py-4">
+                      {project.technologies.slice(0, 4).map((tech) => (
+                        <span
+                          key={tech}
+                          className="font-mono text-[11px] text-ink-silver/80"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </Link>
+                </StaggerItem>
               ))}
-            </div>
+            </StaggerGrid>
           </Reveal>
         </div>
       </section>
@@ -353,11 +354,11 @@ export default function HomePage() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <StaggerGrid className="grid grid-cols-1 gap-8 md:grid-cols-2">
               {engineeringDomains.map((domain) => (
-                <div
+                <StaggerItem
                   key={domain.title}
-                  className="border border-black/10 bg-white/60 p-8 space-y-4"
+                  className="border border-black/10 bg-white/60 p-8 space-y-4 transition-colors hover:bg-white"
                 >
                   <h3 className="font-display text-xl font-semibold tracking-tight text-ink-dark">
                     {domain.title}
@@ -375,9 +376,9 @@ export default function HomePage() {
                       </span>
                     ))}
                   </div>
-                </div>
+                </StaggerItem>
               ))}
-            </div>
+            </StaggerGrid>
           </Reveal>
         </div>
       </section>
@@ -404,7 +405,8 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="divide-y divide-white/10 border-y border-white/10">
+            <HorizonRule className="mb-2" />
+            <div className="divide-y divide-white/10 border-b border-white/10">
               {latestJournal.map((entry) => (
                 <Link
                   key={entry.slug}
