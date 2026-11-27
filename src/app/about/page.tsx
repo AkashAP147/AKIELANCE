@@ -10,7 +10,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About AKIELANCE — company philosophy, vision, mission, leadership by founder Akash Patil, and direct contact channels.",
+    "About AKIELANCE — company philosophy, vision, mission, engineering capabilities, and contact channels.",
 };
 
 export default function AboutPage() {
@@ -92,11 +92,11 @@ export default function AboutPage() {
               <div className="lg:col-span-7 space-y-6">
                 <div className="border border-white/10 bg-midnight p-8 space-y-3">
                   <span className="font-mono text-xs uppercase tracking-[0.18em] text-sky-accent">
-                    AK — Founder Identity
+                    AK — Origin
                   </span>
                   <p className="text-base leading-relaxed text-ink-silver">
-                    Rooted in the identity of its founder, {siteConfig.founder.name}, anchoring the
-                    company in personal accountability and hands-on engineering.
+                    Anchored in the company&apos;s founding identity, grounding AKIELANCE in
+                    personal accountability and hands-on engineering.
                   </p>
                 </div>
 
@@ -122,16 +122,15 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8 space-y-4">
                 <p className="font-mono text-xs uppercase tracking-[0.2em] text-ink-slate">
-                  Leadership & Engineering
+                  Engineering & Capabilities
                 </p>
                 <h2 className="font-display text-3xl font-semibold tracking-[-0.025em] text-ink-dark sm:text-4xl">
-                  {siteConfig.founder.name} — {siteConfig.founder.role}
+                  AKIELANCE Product & Systems Studio
                 </h2>
                 <p className="max-w-2xl text-base leading-relaxed text-ink-slate sm:text-lg">
-                  AKIELANCE is currently a founder-led emerging company operated directly by{" "}
-                  {siteConfig.founder.name}. Rather than manufacturing artificial scale, every
-                  system, prototype, and engineering note is built hands-on—laying the foundation
-                  for a durable global technology company.
+                  Founded and led by {siteConfig.founder.name}, AKIELANCE builds software systems,
+                  AI prototypes, and developer tools directly—prioritizing craft, clarity, and
+                  long-term durability over artificial scale.
                 </p>
               </div>
 
@@ -142,7 +141,7 @@ export default function AboutPage() {
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-ink-dark px-6 py-3 text-sm font-medium text-alabaster transition-colors hover:bg-sky-accent hover:text-obsidian"
                 >
                   <Download className="h-4 w-4" />
-                  Company Profile / Resume (PDF)
+                  Company & Founder Profile (PDF)
                 </a>
                 <div className="grid grid-cols-2 gap-3">
                   <a
@@ -298,7 +297,7 @@ export default function AboutPage() {
                       <p className="font-mono text-[11px] uppercase tracking-wider text-ink-silver">
                         LinkedIn
                       </p>
-                      <p className="text-sm font-medium text-ink-light">Akash Patil</p>
+                      <p className="text-sm font-medium text-ink-light">AKIELANCE / Founder</p>
                     </div>
                   </div>
                   <ArrowUpRight className="h-4 w-4 text-ink-silver" />

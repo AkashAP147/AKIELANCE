@@ -85,7 +85,7 @@ export default function OpenGraphImage() {
             color: "#94A0B4",
           }}
         >
-          <span>Founded by Akash Patil</span>
+          <span>Independent Technology Company</span>
           <span style={{ color: "#5EB8E8" }}>akielance.com</span>
         </div>
       </div>

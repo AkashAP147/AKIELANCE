@@ -6,13 +6,13 @@ export const siteConfig = {
     supportingStatement: "We build ideas into meaningful technology.",
     eyebrow: "INDEPENDENT TECHNOLOGY BRAND",
     heroDescription:
-      "AKIELANCE is a founder-led technology brand exploring ideas, engineering digital products, and building technology with purpose.",
+      "AKIELANCE is an independent technology company exploring ideas, engineering digital products, and building technology with purpose.",
     vision:
       "To create meaningful technology that expands possibilities and makes ambitious ideas real.",
     mission:
       "To explore, engineer, and build useful digital products through thoughtful design and practical innovation.",
     etymology: {
-      ak: "Represents the founder's identity — Akash.",
+      ak: "Anchored in the company's origin and personal accountability in engineering.",
       ciel: "Inspired by the French word for sky — limitless space, altitude, and clarity.",
     },
   },

@@ -18,8 +18,8 @@ export function Footer() {
               {siteConfig.brand.tagline}
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-ink-silver">
-              {siteConfig.brand.supportingStatement} An independent, founder-led technology brand
-              by {siteConfig.founder.name}.
+              {siteConfig.brand.supportingStatement} An independent technology company building
+              thoughtful digital products.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-ink-silver/70 sm:flex-row sm:items-center">
-          <p>© {year} AKIELANCE. Built by {siteConfig.founder.name}.</p>
+          <p>© {year} AKIELANCE. All rights reserved.</p>
           <p className="font-mono tracking-wider uppercase">
             {siteConfig.brand.philosophy}
           </p>

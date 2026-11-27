@@ -132,16 +132,14 @@ export default function HomePage() {
 
               <div className="lg:col-span-7 space-y-8">
                 <p className="text-lg leading-relaxed text-ink-slate">
-                  AKIELANCE is an independent technology brand founded by{" "}
-                  <span className="font-medium text-ink-dark">{siteConfig.founder.name}</span>.
-                  It exists as a disciplined studio for software engineering, applied artificial
-                  intelligence, and thoughtful digital products.
+                  AKIELANCE is an independent technology company building software products,
+                  applied artificial intelligence, and dependable digital infrastructure.
                 </p>
 
                 <div className="grid grid-cols-1 gap-6 border-t border-black/10 pt-8 sm:grid-cols-2">
                   <div className="space-y-2">
                     <span className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-ink-dark">
-                      AK — Akash
+                      AK — Origin
                     </span>
                     <p className="text-sm leading-relaxed text-ink-slate">
                       {siteConfig.brand.etymology.ak}
@@ -296,23 +294,24 @@ export default function HomePage() {
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7 space-y-6">
                 <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky-accent">
-                  04 / Leadership
+                  04 / Studio & Craft
                 </p>
                 <h2 className="font-display text-3xl font-semibold tracking-[-0.025em] sm:text-4xl">
-                  {siteConfig.founder.name}
+                  Built with Engineering Discipline
                 </h2>
                 <p className="font-mono text-xs uppercase tracking-[0.16em] text-ink-silver">
-                  {siteConfig.founder.role}
+                  AKIELANCE Product Lab
                 </p>
                 <p className="max-w-2xl text-base leading-relaxed text-ink-silver sm:text-lg">
-                  {siteConfig.founder.bio}
+                  Founded by {siteConfig.founder.name}, AKIELANCE operates as a focused engineering
+                  studio turning complex technical ideas into clear, dependable digital products.
                 </p>
                 <div className="pt-2">
                   <Link
-                    href="/about#leadership"
+                    href="/about"
                     className="inline-flex items-center gap-2 rounded-full border border-white/18 px-5 py-2.5 text-sm font-medium text-ink-light transition-colors hover:border-sky-accent/60 hover:bg-sky-accent/10"
                   >
-                    About AKIELANCE & Leadership
+                    About AKIELANCE
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </div>
@@ -450,8 +449,8 @@ export default function HomePage() {
                   Building something meaningful?
                 </h2>
                 <p className="text-base leading-relaxed text-ink-silver">
-                  Reach out to discuss engineering collaborations, product ideas, or opportunities
-                  with AKIELANCE and Akash Patil.
+                  Reach out to discuss engineering collaborations, product ideas, or partnerships
+                  with AKIELANCE.
                 </p>
               </div>
               <div className="flex flex-wrap gap-4">
