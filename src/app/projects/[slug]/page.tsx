@@ -23,6 +23,12 @@ export async function generateMetadata({
   return {
     title: project.title,
     description: project.shortDescription,
+    keywords: [project.title, project.category, ...project.technologies, "AKIELANCE"],
+    openGraph: {
+      title: `${project.title} | AKIELANCE`,
+      description: project.shortDescription,
+      type: "article",
+    },
   };
 }
 

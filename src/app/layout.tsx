@@ -27,29 +27,83 @@ export const metadata: Metadata = {
     template: "%s | AKIELANCE",
   },
   description: siteConfig.brand.heroDescription,
+  applicationName: "AKIELANCE",
   keywords: [
     "AKIELANCE",
-    "Akash Patil",
-    "Technology Brand",
+    "AKIELANCE Technology",
     "Software Engineering",
+    "Product Engineering",
     "Full-Stack Development",
     "Artificial Intelligence",
     "Computer Vision",
+    "Infrastructure Diagnostics",
+    "VTU Result Analytics",
   ],
-  authors: [{ name: siteConfig.founder.name }],
-  creator: siteConfig.founder.name,
+  authors: [{ name: "AKIELANCE", url: siteConfig.links.siteUrl }],
+  creator: "AKIELANCE",
+  publisher: "AKIELANCE",
+  alternates: {
+    canonical: "./",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: siteConfig.links.siteUrl,
     siteName: "AKIELANCE",
     title: "AKIELANCE — Beyond the Horizon.",
     description: siteConfig.brand.heroDescription,
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "AKIELANCE — Beyond the Horizon.",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "AKIELANCE — Beyond the Horizon.",
     description: siteConfig.brand.heroDescription,
+    images: ["/opengraph-image"],
   },
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteConfig.links.siteUrl}/#organization`,
+      name: siteConfig.brand.name,
+      url: siteConfig.links.siteUrl,
+      logo: `${siteConfig.links.siteUrl}/icon.svg`,
+      description: siteConfig.brand.heroDescription,
+      email: siteConfig.links.email,
+      sameAs: [siteConfig.links.github, siteConfig.links.linkedin],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteConfig.links.siteUrl}/#website`,
+      url: siteConfig.links.siteUrl,
+      name: siteConfig.brand.name,
+      description: siteConfig.brand.heroDescription,
+      publisher: {
+        "@id": `${siteConfig.links.siteUrl}/#organization`,
+      },
+    },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -70,6 +124,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
       </body>
     </html>
   );

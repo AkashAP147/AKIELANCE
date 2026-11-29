@@ -68,7 +68,7 @@ export const siteConfig = {
     github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/AkashAP147",
     linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com/in/akashpatil147/",
     resumePath: "/resume/Akash-Patil-Resume.pdf",
-    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://akielance.com",
+    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://akielance.vercel.app",
   },
   navigation: [
     { label: "Home", href: "/" },
